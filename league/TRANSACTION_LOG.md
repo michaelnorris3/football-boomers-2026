@@ -451,3 +451,7 @@ Player IDs were not supplied in the initialization data, so the Player ID column
 | TX-20261129-PAT-HENRY-A | 2026-11-29 | 10:06 | 12 | Add | Cazzata Malanga |  | Hunter Henry | Free Agency | Cazzata Malanga |  |  |  | ESPN screenshot Nov 29 | Confirmed standalone add. |
 | TX-20261129-ALEX-COKER-A | 2026-11-29 | 11:36 | 12 | Add | Barcelona Pickpockets |  | Jalen Coker | Free Agency | Barcelona Pickpockets |  |  |  | ESPN screenshot Nov 29 | Confirmed. |
 | TX-20261129-ALEX-ALLEN-D | 2026-11-29 | 11:36 | 12 | Drop | Barcelona Pickpockets |  | Keenan Allen | Barcelona Pickpockets | Waivers |  |  |  | ESPN screenshot Nov 29 | Confirmed. |
+| TX-20261129-CHRIS-ROBINSON-D | 2026-11-29 |  | 12 | Drop | Champs?AllSigns Point 2 YES!! |  | Brian Robinson Jr. | Champs?AllSigns Point 2 YES!! | Waivers |  |  |  | ESPN screenshot Nov 29 | Confirmed standalone drop; time not visible. |
+| TX-20261129-CHRIS-THOMAS-A | 2026-11-29 |  | 12 | Add | Champs?AllSigns Point 2 YES!! |  | Brian Thomas Jr. | Free Agency | Champs?AllSigns Point 2 YES!! |  |  |  | ESPN screenshot Nov 29 | Confirmed standalone add; time not visible. |
+| TX-20261129-JOSH-MASON-A | 2026-11-29 | 12:40 | 12 | Add | Cat Scratch Fever |  | Jordan Mason | Free Agency | Cat Scratch Fever |  |  |  | ESPN screenshot Nov 29 | Confirmed. |
+| TX-20261129-JOSH-PRICE-D | 2026-11-29 | 12:40 | 12 | Drop | Cat Scratch Fever |  | Jadarian Price | Cat Scratch Fever | Waivers |  |  |  | ESPN screenshot Nov 29 | Confirmed. |
