@@ -2,7 +2,7 @@
 
 - Team ID: `TEAM_06`
 - Manager: Michael Norris
-- Snapshot date: **2026-11-25**
+- Snapshot date: **2026-11-29**
 - Snapshot status: **AUTHORITATIVE CURRENT SNAPSHOT**
 - Source: User-provided authoritative initialization data
 - Authoritative: **YES**
@@ -25,7 +25,7 @@
 - WR Ja'Marr Chase, CIN
 - WR Garrett Wilson, NYJ
 - IR Josh Jacobs, GB
-- TE Tyler Warren, IND
+- RB Chris Rodriguez Jr., JAX
 - TE T.J. Hockenson, MIN
 - WR Josh Downs, KC
 - WR Adonai Mitchell, NYJ
@@ -43,3 +43,5 @@
 - 2026-11-25 ESPN waiver run: added Dylan Sampson (CLE RB), dropped Dallas Goedert (PHI TE).
 
 - 2026-11-25 7:21 AM ET: added Buccaneers D/ST, dropped Chiefs D/ST.
+
+- 2026-11-27 11:50 PM ET: added Chris Rodriguez Jr. (JAX RB), dropped Tyler Warren (IND TE).
