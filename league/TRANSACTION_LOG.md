@@ -446,3 +446,6 @@ Player IDs were not supplied in the initialization data, so the Player ID column
 | TX-20261125-ANDREW-PERINE-A | 2026-11-25 | 15:49 | 12 | Add | The Team Who Would Be Champs |  | Samaje Perine | Free Agency | The Team Who Would Be Champs |  |  |  | ESPN screenshot Nov 26 | Confirmed standalone add. |
 | TX-20261126-PAUL-MCLAUGHLIN-A | 2026-11-26 | 10:18 | 12 | Add | The Branch Covidians |  | Chase McLaughlin | Free Agency | The Branch Covidians |  |  |  | ESPN screenshot Nov 26 | Confirmed. |
 | TX-20261126-PAUL-SHRADER-D | 2026-11-26 | 10:18 | 12 | Drop | The Branch Covidians |  | Spencer Shrader | The Branch Covidians | Waivers |  |  |  | ESPN screenshot Nov 26 | Confirmed. |
+| TX-20261127-BOOMERS-RODRIGUEZ-A | 2026-11-27 | 23:50 | 12 | Add | boomers. |  | Chris Rodriguez Jr. | Free Agency | boomers. |  |  |  | ESPN screenshot Nov 29 | Confirmed. |
+| TX-20261127-BOOMERS-WARREN-D | 2026-11-27 | 23:50 | 12 | Drop | boomers. |  | Tyler Warren | boomers. | Waivers |  |  |  | ESPN screenshot Nov 29 | Confirmed. |
+| TX-20261129-PAT-HENRY-A | 2026-11-29 | 10:06 | 12 | Add | Cazzata Malanga |  | Hunter Henry | Free Agency | Cazzata Malanga |  |  |  | ESPN screenshot Nov 29 | Confirmed standalone add. |
