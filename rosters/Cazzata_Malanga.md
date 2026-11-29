@@ -2,7 +2,7 @@
 
 - Team ID: `TEAM_08`
 - Manager: Patrick Durkin
-- Snapshot date: **2026-11-25**
+- Snapshot date: **2026-11-29**
 - Snapshot status: **AUTHORITATIVE CURRENT SNAPSHOT**
 - Source: ESPN Week 9 roster screenshots supplied 2026-11-03
 - Authoritative: **YES**
@@ -16,6 +16,7 @@
 - WR Jaxon Smith-Njigba, SEA
 - WR Christian Watson, GB
 - TE Colston Loveland, CHI
+- TE Hunter Henry, NE
 - RB Rhamondre Stevenson, NE
 - WR Carnell Tate, TEN
 - D/ST Giants, NYG
@@ -46,3 +47,5 @@
 - 2026-11-20 3:19 AM ET waiver: added Steelers D/ST, dropped Jets D/ST.
 
 - 2026-11-24 7:27 AM ET: dropped Courtland Sutton (DEN WR) separately. 2026-11-25 7:21 AM ET: added Giants D/ST, dropped Steelers D/ST.
+
+- 2026-11-29 10:06 AM ET: added Hunter Henry (NE TE) to an open roster spot; no drop shown.
