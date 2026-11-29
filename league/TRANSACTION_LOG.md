@@ -449,3 +449,5 @@ Player IDs were not supplied in the initialization data, so the Player ID column
 | TX-20261127-BOOMERS-RODRIGUEZ-A | 2026-11-27 | 23:50 | 12 | Add | boomers. |  | Chris Rodriguez Jr. | Free Agency | boomers. |  |  |  | ESPN screenshot Nov 29 | Confirmed. |
 | TX-20261127-BOOMERS-WARREN-D | 2026-11-27 | 23:50 | 12 | Drop | boomers. |  | Tyler Warren | boomers. | Waivers |  |  |  | ESPN screenshot Nov 29 | Confirmed. |
 | TX-20261129-PAT-HENRY-A | 2026-11-29 | 10:06 | 12 | Add | Cazzata Malanga |  | Hunter Henry | Free Agency | Cazzata Malanga |  |  |  | ESPN screenshot Nov 29 | Confirmed standalone add. |
+| TX-20261129-ALEX-COKER-A | 2026-11-29 | 11:36 | 12 | Add | Barcelona Pickpockets |  | Jalen Coker | Free Agency | Barcelona Pickpockets |  |  |  | ESPN screenshot Nov 29 | Confirmed. |
+| TX-20261129-ALEX-ALLEN-D | 2026-11-29 | 11:36 | 12 | Drop | Barcelona Pickpockets |  | Keenan Allen | Barcelona Pickpockets | Waivers |  |  |  | ESPN screenshot Nov 29 | Confirmed. |
