@@ -2,7 +2,7 @@
 
 - Team ID: `TEAM_09`
 - Manager: Alex Johnson
-- Snapshot date: **2026-11-20**
+- Snapshot date: **2026-11-29**
 - Snapshot status: **AUTHORITATIVE CURRENT SNAPSHOT**
 - Source: ESPN current roster screenshot supplied 2026-10-13
 - Authoritative: **YES**
@@ -16,7 +16,7 @@
 - QB Caleb Williams, CHI
 - QB Bo Nix, DEN
 - K Cam Little, JAX
-- WR Keenan Allen, SF
+- WR Jalen Coker, CAR
 - RB Chase Brown, CIN
 - RB D'Andre Swift, CHI
 - WR Malik Washington, MIA
@@ -31,3 +31,5 @@
 - 2026-11-18: roster reconciled to ESPN waiver report and confirmed morning activity screenshots.
 
 - 2026-11-20 3:19 AM ET waiver: added Jaguars D/ST, dropped Bears D/ST.
+
+- 2026-11-29 11:36 AM ET ESPN activity: added Jalen Coker (CAR WR), dropped Keenan Allen (SF WR).
