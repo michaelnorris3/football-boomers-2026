@@ -2,7 +2,7 @@
 
 - Team ID: `TEAM_10`
 - Manager: Chris Gibson
-- Snapshot date: **2026-11-29**
+- Snapshot date: **2026-12-02**
 - Snapshot status: **AUTHORITATIVE CURRENT SNAPSHOT**
 - Source: ESPN Week 9 roster screenshots supplied 2026-11-03
 - Authoritative: **YES**
@@ -28,7 +28,7 @@
 - TE Tucker Kraft, GB
 - RB Jacory Croskey-Merritt, WSH
 - RB Ollie Gordon II, MIA
-- WR Brian Thomas Jr., JAX
+- WR Josh Cameron, JAX
 - K Cameron Dicker, LAC
 
 ## Reconciliation notes
@@ -47,3 +47,5 @@
 - 2026-11-25 10:25 AM ET ESPN: added Jacory Croskey-Merritt (WSH RB), dropped Bears D/ST.
 
 - 2026-11-29 ESPN activity (time not visible): dropped Brian Robinson Jr. (ATL RB) separately and added Brian Thomas Jr. (JAX WR) separately; order shown, exact timestamps unknown.
+
+- 2026-12-02 ESPN waiver report: Added Josh Cameron; dropped Brian Thomas Jr.
