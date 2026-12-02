@@ -2,7 +2,7 @@
 
 - Team ID: `TEAM_05`
 - Manager: Nathaniel Smith
-- Snapshot date: **2026-11-25**
+- Snapshot date: **2026-12-01**
 - Snapshot status: **AUTHORITATIVE CURRENT SNAPSHOT**
 - Source: ESPN Week 9 roster screenshots supplied 2026-11-03
 - Authoritative: **YES**
@@ -19,7 +19,6 @@
 - TE Sam LaPorta, DET
 - IR Mike Evans, SF
 - K Ka'imi Fairbairn, HOU
-- QB Deshaun Watson, CLE
 - QB Matthew Stafford, LAR
 - RB Chuba Hubbard, CAR
 - TE Travis Kelce, KC
@@ -36,3 +35,5 @@
 - 2026-11-19 ESPN: added Elic Ayomanor, dropped Kyle Pitts Sr.; separately dropped Lamar Jackson.
 
 - 2026-11-25 ESPN waiver run: added Antonio Williams, dropped Elic Ayomanor; added Deshaun Watson, dropped Will Reichard.
+
+- 2026-12-01 9:50 AM ET ESPN: dropped Deshaun Watson (CLE QB).
