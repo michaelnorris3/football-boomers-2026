@@ -455,3 +455,6 @@ Player IDs were not supplied in the initialization data, so the Player ID column
 | TX-20261129-CHRIS-THOMAS-A | 2026-11-29 |  | 12 | Add | Champs?AllSigns Point 2 YES!! |  | Brian Thomas Jr. | Free Agency | Champs?AllSigns Point 2 YES!! |  |  |  | ESPN screenshot Nov 29 | Confirmed standalone add; time not visible. |
 | TX-20261129-JOSH-MASON-A | 2026-11-29 | 12:40 | 12 | Add | Cat Scratch Fever |  | Jordan Mason | Free Agency | Cat Scratch Fever |  |  |  | ESPN screenshot Nov 29 | Confirmed. |
 | TX-20261129-JOSH-PRICE-D | 2026-11-29 | 12:40 | 12 | Drop | Cat Scratch Fever |  | Jadarian Price | Cat Scratch Fever | Waivers |  |  |  | ESPN screenshot Nov 29 | Confirmed. |
+| TX-20261202-BOOMERS-MITCHELL-D |  |  |  | Drop | boomers. |  | Adonai Mitchell | boomers. | Waivers |  |  |  | ESPN screenshot Dec 2 | Confirmed before Dec 1 07:34; exact date and time not visible. |
+| TX-20261201-PAUL-WORTHY-D | 2026-12-01 | 07:34 | 13 | Drop | The Branch Covidians |  | Xavier Worthy | The Branch Covidians | Waivers |  |  |  | ESPN screenshot Dec 2 | Confirmed. |
+| TX-20261201-PAUL-FLOURNOY-D | 2026-12-01 | 07:34 | 13 | Drop | The Branch Covidians |  | Ryan Flournoy | The Branch Covidians | Waivers |  |  |  | ESPN screenshot Dec 2 | Confirmed. |
