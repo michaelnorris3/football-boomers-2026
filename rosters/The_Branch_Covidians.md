@@ -2,7 +2,7 @@
 
 - Team ID: `TEAM_07`
 - Manager: Paul Gangi
-- Snapshot date: **2026-11-26**
+- Snapshot date: **2026-12-02**
 - Snapshot status: **AUTHORITATIVE CURRENT SNAPSHOT**
 - Source: ESPN Week 9 roster screenshots supplied 2026-11-03
 - Authoritative: **YES**
@@ -18,13 +18,11 @@
 - WR Amon-Ra St. Brown, DET
 - WR Tetairoa McMillan, CAR
 - IR Davante Adams, LAR
-- WR Xavier Worthy, KC
 - TE Harold Fannin Jr., CLE
 - WR Jack Bech, LV
 - D/ST 49ers, SF
 - K Chase McLaughlin, TB
 - WR Devaughn Vele, NO
-- WR Ryan Flournoy, DAL
 
 ## Reconciliation notes
 
@@ -44,3 +42,5 @@
 - 2026-11-25 2:45 PM ET ESPN: added 49ers D/ST, dropped Bills D/ST; added Jack Bech (LV WR), dropped Mark Andrews (BAL TE).
 
 - 2026-11-26 10:18 AM ET ESPN: added Chase McLaughlin (TB K), dropped Spencer Shrader (IND K).
+
+- 2026-12-01 7:34 AM ET ESPN: dropped Xavier Worthy (KC WR) and Ryan Flournoy (DAL WR).
