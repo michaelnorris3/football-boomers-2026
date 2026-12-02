@@ -2,7 +2,7 @@
 
 - Team ID: `TEAM_06`
 - Manager: Michael Norris
-- Snapshot date: **2026-11-29**
+- Snapshot date: **2026-12-02**
 - Snapshot status: **AUTHORITATIVE CURRENT SNAPSHOT**
 - Source: User-provided authoritative initialization data
 - Authoritative: **YES**
@@ -28,7 +28,6 @@
 - RB Chris Rodriguez Jr., JAX
 - TE T.J. Hockenson, MIN
 - WR Josh Downs, KC
-- WR Adonai Mitchell, NYJ
 
 - 2026-11-14 9:56 PM ET: added Jake Bates (DET K), dropped Cameron Dicker (LAC K), ESPN activity screenshot.
 
@@ -45,3 +44,5 @@
 - 2026-11-25 7:21 AM ET: added Buccaneers D/ST, dropped Chiefs D/ST.
 
 - 2026-11-27 11:50 PM ET: added Chris Rodriguez Jr. (JAX RB), dropped Tyler Warren (IND TE).
+
+- Confirmed by December 2 ESPN screenshot: dropped Adonai Mitchell (NYJ WR) before December 1 7:34 AM; exact date and time not visible.
