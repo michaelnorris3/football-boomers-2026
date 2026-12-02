@@ -20,6 +20,8 @@
 - IR Davante Adams, LAR
 - TE Harold Fannin Jr., CLE
 - WR Jack Bech, LV
+- WR Jordan Addison, MIN
+- WR Makai Lemon, PHI
 - D/ST 49ers, SF
 - K Chase McLaughlin, TB
 - WR Devaughn Vele, NO
@@ -44,3 +46,5 @@
 - 2026-11-26 10:18 AM ET ESPN: added Chase McLaughlin (TB K), dropped Spencer Shrader (IND K).
 
 - 2026-12-01 7:34 AM ET ESPN: dropped Xavier Worthy (KC WR) and Ryan Flournoy (DAL WR).
+
+- 2026-12-02 ESPN waiver report: Added Jordan Addison and Makai Lemon.
